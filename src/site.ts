@@ -15,13 +15,14 @@ export const WAYS = [
   { title: 'AI and platform work', text: 'AI-assisted development setup for teams, and cost and performance optimization for production systems.' },
 ];
 
-// Dates are YYYY-MM. Roles are newest first. `earlier` entries render as compact one-line rows; `work` links case studies.
+// Dates are YYYY-MM. Roles are newest first. `earlier` entries render as compact one-line rows; `work` links case studies, `writing` links articles.
 export const HISTORY = [
   {
     company: 'Ailytics',
     about: 'AI video safety monitoring',
     location: 'Singapore',
     mode: 'Remote',
+    writing: [{ slug: 'cleaning-up-a-forked-codebase', label: 'Cleaning up a forked codebase' }],
     roles: [{ title: 'Lead Frontend Engineer', start: '2026-01', end: '2026-06' }],
   },
   {

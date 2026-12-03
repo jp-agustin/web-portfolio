@@ -43,6 +43,14 @@ const where = (job: Job) =>
               ))}
             </p>
           )}
+          {'writing' in job && (
+            <p class="cases">
+              Writing:{' '}
+              {job.writing.map((w, i) => (
+                <>{i > 0 && ' · '}<a href={`/writing/${w.slug}`}>{w.label}</a></>
+              ))}
+            </p>
+          )}
         </div>
       </li>
     ),
